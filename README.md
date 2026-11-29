@@ -3,7 +3,7 @@
 <!-- oeis-status:begin -->
 **OEIS status: not submitted** (lab registry, 29 Nov 2026).
 
-- [A075245](https://oeis.org/A075245), conjectured formula fails at n = 409 (10 failures up to 2000): **candidate** (2026-11-13: repository built (core c5)). Certificate: partial.
+- [A075245](https://oeis.org/A075245), conjectured formula fails at n = 409 (10 failures up to 2000): **verified** (2026-11-29: the guide's own exact search to n = 2000 and reading of proof.md; certificate complete (29 Nov 2026 WITA)). Certificate: complete.
 
 Rules and the full registry: [athanor-oeis](https://github.com/iwasborninbali/athanor-oeis/blob/main/REGISTRY.md).
 <!-- oeis-status:end -->

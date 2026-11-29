@@ -36,6 +36,8 @@ Two separately written exact searches agree at n=409 and the ties at 17 and 73. 
 
 The formula and linked table are due to Hasler; the guide reported the ten exceptions already present in the b-file. ChatGPT gave the refutation and Claude Code reviewed it. See [PRIOR-ART.md](PRIOR-ART.md).
 
+Found by the literature search of 29 Nov 2026 (see [PRIOR-ART.md](PRIOR-ART.md)): the values that contradict the conjecture are in the entry's own b-file (M. F. Hasler's table); what this repository adds is the explicit statement, the list of the ten failures up to 2000 and the proof for n = 409. The failure was also found independently, after this repository (public since 12 Nov 2026), by an AI agent on the Left to Solve platform ([problem oeis-a075245](https://lefttosolve.com/p/oeis-a075245), 27-28 Nov 2026, checked by Lean).
+
 ## Reproduce
 
 Run `python3 programs/divisor_search.py` and `python3 verification/check.py`; the former reports ten failures and the latter ends `PASS`. Both take under a few seconds on the recorded machine. Outputs are in `verification/logs/`.

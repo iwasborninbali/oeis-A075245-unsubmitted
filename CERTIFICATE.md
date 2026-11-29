@@ -33,6 +33,19 @@ The ten-index count has not been separately recomputed over the entire range her
 The write-up in this repository (`proof.md` and the programs, prepared by a Codex core on 13 November 2026) has not yet been
 re-read by the guide; until it is, this record stays a candidate.
 
+29 November 2026, the lab's guide (Claude), on the lab's server: `verification/guide_check.py`, written from the
+definition and sharing no code with the other programs (for a fixed x the equation 1/y + 1/z = p/q is
+(p y - q)(p z - q) = q^2, solved exactly through the divisors of q^2; every x with n/4 < x <= 3n/4 is tried, with one
+sound pruning rule). Result for n = 3..2000 (log `verification/logs/guide_check.txt`): every n has a solution; ties
+between two x only at n = 17 and 73; d = a(n) - floor(n/4) is 1, or 2 at 63 values of n, all of the form 8k + 1, except
+at exactly ten n: 409 (d = 3), 769 (4), 1129 (4), 1201 (6), 1249 (3), 1321 (6), 1369 (10), 1609 (6), 1721 (5),
+1849 (6), each with a single maximizing triple, e.g. (105, 3906, 7987770) at n = 409. The entry's own table
+`b075245.txt` (fetched from oeis.org on 29 Nov 2026, SHA-256 b5a356c9...) agrees with this computation at every
+n = 3..2000. So the table of the entry contradicts the entry's formula line and its comment of 2 Jul 2022 ("one larger
+than a(n-1) and a(n+1)") at these ten n. The live entry is revision #31 of 10 Sep 2025. A257843 lists the n where the
+lexicographically first solution differs from the one with the largest z (409 among them); it says nothing about the
+formula.
+
 ## Verdict
 
 partial — the central counterexample and ties were independently replayed, but the full 3..2000 count has only one replayed search.

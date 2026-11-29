@@ -1,0 +1,22 @@
+# 2026-11-29T01:33:31Z python3 verification/guide_check.py b075245.txt (the b-file fetched from https://oeis.org/A075245/b075245.txt, SHA-256 b5a356c93ac753112f8c76debf25020ee95ca75d9c431778212d57e5c81e76f5; run at guide-home)
+n without a solution: []
+n with two maximizing x (the least is taken): [(17, [5, 6]), (73, [20, 21])]
+n with d = 2: 63 of them not of the form 8k+1: []
+failures of 'a(n) = floor(n/4) + d, d = 1, or d = 2 for some n = 8k+1':
+  n = 409: d = 3, maximizing triples [(105, 3906, 7987770)]
+  n = 769: d = 4, maximizing triples [(196, 10052, 27054958)]
+  n = 1129: d = 4, maximizing triples [(286, 21527, 631903558)]
+  n = 1201: d = 6, maximizing triples [(306, 15980, 172727820)]
+  n = 1249: d = 3, maximizing triples [(315, 35770, 402090570)]
+  n = 1321: d = 6, maximizing triples [(336, 19299, 407903664)]
+  n = 1369: d = 10, maximizing triples [(352, 12358, 80475296)]
+  n = 1609: d = 6, maximizing triples [(408, 28543, 1102216488)]
+  n = 1721: d = 5, maximizing triples [(435, 39402, 9832572090)]
+  n = 1849: d = 6, maximizing triples [(468, 37625, 757165500)]
+b-file: 1998 lines; differences from this computation for n = 3..2000: []
+DONE
+
+real	0m0.905s
+user	0m0.888s
+sys	0m0.016s
+exit 0

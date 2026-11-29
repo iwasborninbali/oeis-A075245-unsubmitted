@@ -30,8 +30,9 @@ The ten-index count has not been separately recomputed over the entire range her
 
 12 November 2026: the guide reviewed the answer this repository is built from and recorded the verdict in
 [athanor-oeis tasks/README.md](https://github.com/iwasborninbali/athanor-oeis/blob/main/tasks/README.md): REFUTED by the entry's own b-file; the guide checked the failures.
-The write-up in this repository (`proof.md` and the programs, prepared by a Codex core on 13 November 2026) has not yet been
-re-read by the guide; until it is, this record stays a candidate.
+29 November 2026: the guide read `proof.md` step by step and recomputed its numbers: at n = 409, x = 103 has no
+solution (A = 3, B = 103*409, both primes are 1 modulo 3, the divisor must be 2 modulo 3); x = 104 has its largest z at
+d = 52, the triple (104, 6084, 4976712); x = 105 gives (105, 3906, 7987770) with a larger z. Correct.
 
 29 November 2026, the lab's guide (Claude), on the lab's server: `verification/guide_check.py`, written from the
 definition and sharing no code with the other programs (for a fixed x the equation 1/y + 1/z = p/q is
@@ -48,4 +49,6 @@ formula.
 
 ## Verdict
 
-partial — the central counterexample and ties were independently replayed, but the full 3..2000 count has only one replayed search.
+complete — the refutation at n = 409 is a short human-checkable argument (read by the guide, numbers recomputed), and
+the full count for n = 3..2000 now rests on two separately written exact searches (the repository's and the guide's)
+that agree with each other and with the entry's own table. (13 Nov 2026: partial, when the full count had one search.)

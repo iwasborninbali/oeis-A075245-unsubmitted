@@ -1,7 +1,7 @@
 # OEIS A075245: maximum-denominator formula fails (not yet submitted)
 
 <!-- oeis-status:begin -->
-**OEIS status: not submitted** (lab registry, 1 Dec 2026).
+**OEIS status: not submitted** (lab registry, 2 Dec 2026).
 
 - [A075245](https://oeis.org/A075245), conjectured formula fails at n = 409 (10 failures up to 2000): **verified** (2026-11-29: literature search (LITERATURE-SEARCH.md): partly-known. The values are in the entry's own b-file; the failure at 409 stated by us (public 12 Nov 2026) and, independently, refuted in Lean on Le). Certificate: complete.
 
